@@ -1,5 +1,6 @@
 Welcome to the Wings_of_Victory wiki!
 
+Aiming for 1st release to 1.14 first week of December
 
 TODOS:
 
