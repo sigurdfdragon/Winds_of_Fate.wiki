@@ -21,3 +21,5 @@ Map Improvements?
 
 Saurians?
 Have a battle with/versus saurians where when you win, they ally with you (08 or 09?)
+
+AI tuning - Sigurd handling during playthrough
