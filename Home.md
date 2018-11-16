@@ -5,10 +5,8 @@ Aiming for 1st release to 1.14 first week of December
 TODOS:
 
 Make the dialog & story coherent, sensible & formal sounding throughout.
-* Story/Dialog for S12 Confrontation
-* Story for Epilogue
-* Human runners are islefolk/wesfolk descendants that were captured
-* How to deal with fact that drakes think their islands are the whole of the known world? Having slaves/runners kinda contradicts it.
+* Human runners are islefolk/wesfolk descendants that were captured (Does it need mentioning?)
+* How to deal with fact that drakes think their islands are the whole of the known world? Having slaves/runners kinda contradicts it?
 
 
 Map Improvements?
@@ -22,4 +20,4 @@ Map Improvements?
 Saurians?
 Have a battle with/versus saurians where when you win, they ally with you (08 or 09?)
 
-AI tuning - Sigurd handling during playthrough
+AI tuning
